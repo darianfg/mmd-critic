@@ -1,0 +1,66 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mmd-critic-modern"
+version = "0.1.0"
+description = "MMD-critic prototype + criticism selection with CLIP embeddings for ImageFolder datasets."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Darian Fernandez", email = "darianfg10@gmail.com" },
+]
+keywords = [
+    "interpretability",
+    "explainability",
+    "mmd-critic",
+    "prototypes",
+    "criticisms",
+    "clip",
+    "computer-vision",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Image Recognition",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scikit-learn>=1.3",
+    "open_clip_torch>=2.20",
+    "torch>=2.0",
+    "Pillow>=10.0",
+    "tqdm>=4.65",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+    "pytest-cov>=4.1",
+]
+
+[project.scripts]
+mmd-critic = "mmd_critic.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/darianfg/mmd-critic-modern"
+Repository = "https://github.com/darianfg/mmd-critic-modern"
+Issues = "https://github.com/darianfg/mmd-critic-modern/issues"
+
+[tool.setuptools.packages.find]
+include = ["mmd_critic*"]
+exclude = ["tests*", "scripts*", "examples*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-ra"

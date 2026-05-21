@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: "mmd-critic-modern"
+message: "If you use this software, please cite both the software and the original MMD-critic paper."
+type: software
+authors:
+  - family-names: "Fernandez"
+    given-names: "Darian"
+    email: "darianfg10@gmail.com"
+repository-code: "https://github.com/darianfg/mmd-critic-modern"
+version: 0.1.0
+date-released: "2026-05-21"
+license: MIT
+keywords:
+  - interpretability
+  - explainability
+  - mmd-critic
+  - prototypes
+  - criticisms
+  - clip
+references:
+  - type: conference-paper
+    authors:
+      - family-names: "Kim"
+        given-names: "Been"
+      - family-names: "Khanna"
+        given-names: "Rajiv"
+      - family-names: "Koyejo"
+        given-names: "Oluwasanmi"
+    title: "Examples are not Enough, Learn to Criticize! Criticism for Interpretability"
+    year: 2016
+    conference:
+      name: "Advances in Neural Information Processing Systems (NeurIPS)"

@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# IDEs / editors
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# Build artifacts
+build/
+dist/
+*.whl
+
+# Notebooks
+.ipynb_checkpoints/
+
+# MMD-critic specific
+.mmd_cache/
+mmd_results/
+mmd_results_*/
